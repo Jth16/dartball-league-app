@@ -113,8 +113,16 @@ const Home = (props) => {
       <section style={{ marginTop: 6 }}>
         <div style={blurb}>
           <h3 style={{ margin: '0 0 8px 0' }}>Latest News</h3>
-         
+
           <p style={small}>Entry to the Firehall will be either through the Truck Room or the Bar. The Main Hall doors will be closed on Dartball Night.</p>
+        </div>
+        <div style={blurb}>
+          <h3 style={{ margin: '0 0 8px 0' }}>Makeup Games</h3>
+          <ul style={{ ...small, margin: 0, paddingLeft: 20 }}>
+            <li>Nov. 23rd: BBD vs Wally World</li>
+            <li>Nov. 30th: BBD vs Softball Dads</li>
+            <li>Dec. 7th: Wally World vs Tipsy Tossers</li>
+          </ul>
         </div>
         <div style={blurb}>
           <h3 style={{ margin: '0 0 8px 0' }}>League Rules</h3>
